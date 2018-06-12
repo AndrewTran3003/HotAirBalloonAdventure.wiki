@@ -1,0 +1,4 @@
+The game “Hot Air Balloon Adventure” is a fun and simple game for quick refreshment. You move the hot air balloon around the screen to collect items and try to avoid dangerous things such as bombs and daggers. You can use bullet to shoot bad things but that decreases your score or may even decrease your life point. You eat fruit to get point, eat star for protection layer and heart for life point. 
+
+
+The object will interact with other objects. A fruit or a star is destroyed whenever it touches a bad thing. A star can destroy the dagger but cannot destroy the bomb. A dagger can destroy fruit and heart and can be destroyed by a star. A bomb can destroy all object except the bullet. A bullet can destroy everything, include good and bad thing 
